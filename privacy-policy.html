@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Politique de confidentialité – GoKifu</title>
+  <title>Politique de confidentialité – KifuGo</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -13,57 +13,174 @@
       line-height: 1.6;
       color: #333;
     }
-    h1, h2 {
+    h1, h2, h3 {
       color: #222;
+    }
+    hr {
+      margin: 3rem 0;
     }
   </style>
 </head>
 <body>
 
-  <h1>Politique de confidentialité – GoKifu</h1>
+  <h1>Politique de confidentialité – KifuGo</h1>
 
-  <p>Dernière mise à jour : 11/06/2025</p>
+  <p>Dernière mise à jour : 03/12/2026. <a href="#english">English version below.</a></p>
 
   <p>
-    L'application <strong>GoKifu</strong> respecte la vie privée de ses utilisateurs.
-    Cette politique décrit comment les informations sont traitées dans le cadre de l’utilisation de l’application.
+    KifuGo (anciennement GoKifu) est une application pour enregistrer, étudier et analyser des parties de go.
+    Cette page explique quelles données l'application envoie, à qui, et pourquoi.
+    KifuGo ne vend aucune donnée et n'affiche pas de publicité.
   </p>
 
-  <h2>Données collectées</h2>
-  <p>GoKifu ne collecte, ne stocke ni ne partage <strong>aucune donnée personnelle</strong> des utilisateurs.</p>
-
-  <h2>Paramètres enregistrés localement</h2>
-  <p>
-    L’application peut enregistrer localement certains paramètres afin d’améliorer votre expérience, notamment :
-  </p>
+  <h2>Données liées à votre compte</h2>
   <ul>
-    <li>Le mode d'affichage (clair ou sombre)</li>
-    <li>La langue de l’interface</li>
-    <li>L’apparence du plateau de jeu (design, pierres, etc.)</li>
+    <li><strong>Connexion avec Google</strong> : votre adresse e-mail, votre nom et votre photo de profil Google,
+      ainsi qu'un identifiant technique, sont traités par Google (Firebase Authentication) pour vous connecter.</li>
+    <li><strong>Compte KifuGo</strong> : un identifiant de compte est créé sur le serveur de KifuGo et relié à votre connexion Google.</li>
+    <li><strong>Bibliothèque</strong> : vos parties (fichiers SGF, qui peuvent contenir des noms de joueurs), vos dossiers,
+      vos analyses et vos exercices de l'Académie sont enregistrés sur le serveur de KifuGo pour être sauvegardés
+      et retrouvés sur vos appareils.</li>
+    <li><strong>Analyses</strong> : les positions à analyser sont envoyées au serveur de KifuGo, qui les fait calculer par
+      le moteur KataGo sur des serveurs de calcul loués (Vast.ai, Modal). Ces serveurs reçoivent les positions, sans votre identité.
+      Une partie envoyée pour reconnaître votre style de jeu est traitée par le serveur de KifuGo.</li>
+    <li><strong>Abonnements</strong> : les achats passent par Google Play. RevenueCat gère l'état de votre abonnement,
+      relié à votre identifiant de compte KifuGo. KifuGo ne voit jamais vos moyens de paiement.</li>
   </ul>
+
+  <h2>Données techniques</h2>
+  <ul>
+    <li><strong>Protection de l'application</strong> : Google (Firebase App Check, Play Integrity) vérifie que les requêtes
+      viennent bien de l'application officielle.</li>
+    <li><strong>Journaux du serveur</strong> : l'hébergeur du serveur (Render) enregistre l'adresse IP et l'heure des requêtes,
+      pour le fonctionnement et la sécurité. Ces journaux sont conservés pour une durée limitée.</li>
+    <li><strong>Diagnostic de connexion</strong> : si la connexion à votre compte échoue, un court code d'erreur et la version de
+      l'application sont envoyés au serveur, pour comprendre la panne.</li>
+    <li><strong>Google Play Jeux</strong> (facultatif) : si vous le connectez, vos succès et votre sauvegarde sont gérés par Google.</li>
+  </ul>
+
+  <h2>Statistiques d'utilisation anonymes</h2>
   <p>
-    Ces données sont stockées <strong>uniquement sur votre appareil</strong> et ne sont jamais transmises à des serveurs tiers.
+    Depuis la version 1.1.0, l'application signale certaines actions, par exemple « le bouton Voir les plans a été touché ».
+    Le serveur n'ajoute qu'un au total du jour pour cette action. Chaque total est seulement accompagné de la version de l'application,
+    du type d'abonnement et de l'ancienneté de l'installation (moins de 7 jours, moins de 30 jours ou plus).
+    Aucun identifiant de compte ni d'appareil n'est envoyé, et le serveur ne garde rien d'autre que ces totaux
+    (l'adresse IP n'apparaît que dans les journaux de l'hébergeur, comme pour toute requête). Ces totaux ne permettent pas de savoir
+    qui a fait quoi. Ils servent uniquement à améliorer l'application.
   </p>
 
-  <h2>Accès à Internet</h2>
+  <h2>Données gardées sur votre appareil</h2>
   <p>
-    L’application peut accéder à Internet pour des mises à jour ou pour télécharger des contenus (comme des parties professionnelles), mais ne transmet aucune information utilisateur.
+    Les réglages (thème, langue, apparence du goban, sons, vibrations…) restent sur votre appareil.
+  </p>
+
+  <h2>Conservation et suppression</h2>
+  <p>
+    Les données de votre compte sont conservées tant que votre compte existe.
+    Pour faire supprimer votre compte et toutes ses données, écrivez à l'adresse ci-dessous depuis l'adresse e-mail de votre compte Google :
+    la suppression est faite sous 30 jours. Supprimer le compte n'annule pas un abonnement Google Play en cours :
+    annulez-le dans le Play Store.
+  </p>
+
+  <h2>Vos droits</h2>
+  <p>
+    Conformément au RGPD, vous pouvez demander l'accès à vos données, leur correction ou leur suppression en écrivant à l'adresse ci-dessous.
+    Vous pouvez aussi adresser une réclamation à la CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).
+    Certains prestataires cités (Google, RevenueCat, Render, Vast.ai, Modal) peuvent traiter des données hors de l'Union européenne.
   </p>
 
   <h2>Enfants</h2>
   <p>
-    GoKifu ne cible pas spécifiquement les enfants de moins de 13 ans et ne collecte pas de données personnelles, conformément à la réglementation en vigueur (COPPA, RGPD-K).
+    KifuGo ne s'adresse pas spécifiquement aux enfants de moins de 13 ans.
   </p>
 
   <h2>Modifications</h2>
   <p>
-    Si cette politique venait à changer, elle sera mise à jour sur cette page et la date de mise à jour sera modifiée.
+    Si cette politique change, elle est mise à jour sur cette page avec sa nouvelle date.
   </p>
 
   <h2>Contact</h2>
   <p>
-    Pour toute question concernant cette politique, vous pouvez nous contacter à l’adresse suivante :<br>
-    <a href="mailto:bousquet.dev@gmail.com">bousquet.dev@gmail.com</a>
+    <a href="mailto:gokifuapp@gmail.com">gokifuapp@gmail.com</a>
+  </p>
+
+  <hr>
+
+  <h1 id="english">Privacy Policy – KifuGo</h1>
+
+  <p>Last updated: 2026-12-03.</p>
+
+  <p>
+    KifuGo (formerly GoKifu) is an app to record, study and analyze Go games.
+    This page explains what data the app sends, to whom, and why.
+    KifuGo sells no data and shows no ads.
+  </p>
+
+  <h2>Account data</h2>
+  <ul>
+    <li><strong>Google sign-in</strong>: your email address, name and Google profile picture, plus a technical identifier,
+      are processed by Google (Firebase Authentication) to sign you in.</li>
+    <li><strong>KifuGo account</strong>: an account identifier is created on the KifuGo server and linked to your Google sign-in.</li>
+    <li><strong>Library</strong>: your games (SGF files, which may contain player names), folders, analyses and Academy exercises
+      are stored on the KifuGo server so they are backed up and available on your devices.</li>
+    <li><strong>Analyses</strong>: positions to analyze are sent to the KifuGo server, which has them computed by the KataGo engine
+      on rented computing servers (Vast.ai, Modal). These servers receive the positions, not your identity.
+      A game sent to recognize your playing style is processed by the KifuGo server.</li>
+    <li><strong>Subscriptions</strong>: purchases go through Google Play. RevenueCat manages your subscription status, linked to your
+      KifuGo account identifier. KifuGo never sees your payment details.</li>
+  </ul>
+
+  <h2>Technical data</h2>
+  <ul>
+    <li><strong>App protection</strong>: Google (Firebase App Check, Play Integrity) checks that requests come from the official app.</li>
+    <li><strong>Server logs</strong>: the server host (Render) records the IP address and time of requests, for operation and security.
+      These logs are kept for a limited time.</li>
+    <li><strong>Sign-in diagnostics</strong>: if signing in to your account fails, a short error code and the app version are sent
+      to the server, to understand the failure.</li>
+    <li><strong>Google Play Games</strong> (optional): if you connect it, your achievements and saved game are handled by Google.</li>
+  </ul>
+
+  <h2>Anonymous usage statistics</h2>
+  <p>
+    Since version 1.1.0, the app reports some actions, for example “the See plans button was tapped”.
+    The server only adds one to that action's daily total. Each total only carries the app version, the subscription type and the
+    install age (under 7 days, under 30 days, or more). No account or device identifier is sent, and the server keeps nothing but these totals
+    (the IP address only appears in the host's logs, as for any request). These totals cannot tell who did what. They are only used to improve the app.
+  </p>
+
+  <h2>Data kept on your device</h2>
+  <p>
+    Settings (theme, language, board appearance, sounds, vibrations…) stay on your device.
+  </p>
+
+  <h2>Retention and deletion</h2>
+  <p>
+    Your account data is kept as long as your account exists.
+    To have your account and all its data deleted, write to the address below from your Google account's email address:
+    deletion is done within 30 days. Deleting the account does not cancel an active Google Play subscription:
+    cancel it in the Play Store.
+  </p>
+
+  <h2>Your rights</h2>
+  <p>
+    Under the GDPR, you can ask to access, correct or delete your data by writing to the address below.
+    You can also lodge a complaint with the CNIL (<a href="https://www.cnil.fr">www.cnil.fr</a>).
+    Some of the providers listed (Google, RevenueCat, Render, Vast.ai, Modal) may process data outside the European Union.
+  </p>
+
+  <h2>Children</h2>
+  <p>
+    KifuGo is not specifically directed at children under 13.
+  </p>
+
+  <h2>Changes</h2>
+  <p>
+    If this policy changes, this page is updated with its new date.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    <a href="mailto:gokifuapp@gmail.com">gokifuapp@gmail.com</a>
   </p>
 
 </body>
